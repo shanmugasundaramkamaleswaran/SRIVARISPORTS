@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Vari Sports | Premium Sports & Fitness Gear Portfolio</title>
+  <meta name="description" content="Explore Sri Vari Sports, your elite destination for authentic sports equipment, rackets, footwear, fitness gear, and custom stringing services. Visit our store or send an inquiry today!">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M6 12A6 6 0 0 1 18 12"></path>
+        </svg>
+        SRI VARI <span>SPORTS</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#features">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <a href="#contact" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.85rem; display: none;">Inquire Now</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="hero-tag">Welcome to Sri Vari Sports</span>
+      <h1 class="hero-title gradient-text">Elevate Your Game With Elite Gear</h1>
+      <p class="hero-desc">Your ultimate neighborhood sports hub. Offering professional-grade rackets, cricket gear, sports footwear, and premium training accessories from the world's leading brands.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">
+          Explore Products
+          <svg style="margin-left: 8px;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-subtitle">Our Legacy</span>
+          <h2 class="section-title gradient-text" style="margin-bottom: 1.5rem;">Dedicated To Your Athletic Excellence</h2>
+          <p>At Sri Vari Sports, we believe every athlete deserves access to standard equipment that pushes limits. For years, we have served as the trusted retailer for schools, academy players, hobbyists, and professional athletes.</p>
+          <p>We do not just sell gear; we offer expert guidance to ensure you select the perfect equipment matching your skill levels. From high-tension racket customization to custom bat oiling, we ensure your gear is primed for top performance.</p>
+          
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Authentic Brands</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">5k+</span>
+              <span class="stat-label">Happy Athletes</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">15+</span>
+              <span class="stat-label">Years of Trust</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <div class="about-image-wrapper">
+            <!-- Using IMG5.webp as a visually striking visual for the about section -->
+            <img src="IMG5.webp" alt="Premium Sport Shoes Showcase" style="width: 100%; height: 450px; object-fit: cover;">
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-text">100% Genuine</span>
+            <span class="about-badge-sub">Manufacturer warranty</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Showcase Section -->
+  <section class="section" id="products" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Curated Collection</span>
+        <h2 class="section-title gradient-text">Featured Sports & Fitness Gear</h2>
+      </div>
+
+      <!-- Categories Filter -->
+      <div class="products-filter">
+        <button class="filter-btn active" data-filter="all">All Equipment</button>
+        <button class="filter-btn" data-filter="rackets">Rackets & Bats</button>
+        <button class="filter-btn" data-filter="footwear">Footwear</button>
+        <button class="filter-btn" data-filter="accessories">Training Accessories</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid">
+        
+        <!-- Product 1 (using IMG2.jpg - Cricket/Academy Gear) -->
+        <div class="product-card" data-category="rackets">
+          <div class="product-image-container">
+            <span class="product-badge">New Arrival</span>
+            <img src="IMG2.jpg" alt="Pro-Series English Willow Cricket Bat">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Rackets & Bats</span>
+            <h3 class="product-title">Pro-Series English Willow Bat</h3>
+            <p class="product-price" style="font-size: 1.1rem; color: var(--primary); margin-bottom: 1rem;">Premium Grade</p>
+            <div class="product-footer">
+              <button class="product-btn enquire-btn" data-product="Pro-Series English Willow Bat">Enquire Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 (using IMG3.webp - Accessories / Match Balls) -->
+        <div class="product-card" data-category="accessories">
+          <div class="product-image-container">
+            <img src="IMG3.webp" alt="High-Performance Leather Match Balls">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Training Accessories</span>
+            <h3 class="product-title">Match Leather Cricket Balls</h3>
+            <p class="product-price" style="font-size: 1.1rem; color: var(--primary); margin-bottom: 1rem;">Club Standard</p>
+            <div class="product-footer">
+              <button class="product-btn enquire-btn" data-product="Match Leather Cricket Balls">Enquire Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 (using IMG5.webp - Footwear) -->
+        <div class="product-card" data-category="footwear">
+          <div class="product-image-container">
+            <span class="product-badge">Trending</span>
+            <img src="IMG5.webp" alt="Professional Court & Running Shoes">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Footwear</span>
+            <h3 class="product-title">Elite Grip Multi-Court Shoes</h3>
+            <p class="product-price" style="font-size: 1.1rem; color: var(--primary); margin-bottom: 1rem;">Ergonomic Cushioning</p>
+            <div class="product-footer">
+              <button class="product-btn enquire-btn" data-product="Elite Grip Multi-Court Shoes">Enquire Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 (using IMG6.webp - Badminton / Rackets) -->
+        <div class="product-card" data-category="rackets">
+          <div class="product-image-container">
+            <img src="IMG6.webp" alt="High-Tension Graphite Badminton Rackets">
+          </div>
+          <div class="product-info">
+            <span class="product-category">Rackets & Bats</span>
+            <h3 class="product-title">Full Graphite Badminton Racket</h3>
+            <p class="product-price" style="font-size: 1.1rem; color: var(--primary); margin-bottom: 1rem;">High Tension Frame</p>
+            <div class="product-footer">
+              <button class="product-btn enquire-btn" data-product="Full Graphite Badminton Racket">Enquire Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner section -->
+  <section class="banner">
+    <div class="banner-glow"></div>
+    <div class="container banner-content">
+      <h2>Ready to Dominate the Court?</h2>
+      <p>Visit Sri Vari Sports today for exclusive in-store deals and custom adjustments for your equipment.</p>
+      <a href="#contact" class="btn btn-primary">Find Our Store</a>
+    </div>
+  </section>
+
+  <!-- Features & Services Section -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Why Choose Us</span>
+        <h2 class="section-title gradient-text">Premium Service Quality</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">100% Genuine Gear</h3>
+          <p class="feature-desc">We work directly with authorized distributors of major international brands to bring you 100% authentic equipment.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Racket Stringing</h3>
+          <p class="feature-desc">High-precision electronic stringing for Badminton, Tennis, and Squash rackets using top-grade Yonex and Li-Ning strings.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+          </div>
+          <h3 class="feature-title">Expert Advice</h3>
+          <p class="feature-desc">Our store staff comprises former players and fitness enthusiasts who can guide you to find gear matching your game style.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section class="section" id="contact" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title gradient-text">Connect With Sri Vari Sports</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Visit Our Showroom</h3>
+          <p style="color: var(--text-muted); margin-bottom: 2rem;">Drop by our retail shop for personalized customer service, equipment trials, and expert recommendations.</p>
+          
+          <ul class="contact-info-list">
+            <li class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-info-text">
+                <h4>Shop Address</h4>
+                <p>Sri Vari Sports, Main Market Road,<br>Coimbatore, Tamil Nadu, India</p>
+              </div>
+            </li>
+
+            <li class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-info-text">
+                <h4>Phone Number</h4>
+                <p>+91 98765 43210 / +91 422 234567</p>
+              </div>
+            </li>
+
+            <li class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-info-text">
+                <h4>Email Address</h4>
+                <p>sales@srivarisports.com</p>
+              </div>
+            </li>
+
+            <li class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div class="contact-info-text">
+                <h4>Working Hours</h4>
+                <p>Mon - Sat: 9:30 AM - 9:00 PM<br>Sunday: 11:00 AM - 7:00 PM</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <h3 style="margin-bottom: 0.5rem; font-family: var(--font-heading); font-weight: 700;">Product Inquiry</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem;">Interested in a specific brand or item? Drop your details and we will call you back with pricing and availability.</p>
+          
+          <form id="inquiryForm" action="#">
+            <div class="form-group">
+              <label class="form-label" for="clientName">Your Name</label>
+              <input type="text" id="clientName" class="form-control" placeholder="John Doe" required>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label" for="clientContact">Phone / Email</label>
+              <input type="text" id="clientContact" class="form-control" placeholder="e.g. +91 99999 88888 or email@domain.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="clientProduct">Interested Product/Category</label>
+              <input type="text" id="clientProduct" class="form-control" placeholder="e.g. Badminton Racket Stringing / Yonex Shoes">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="clientMessage">Message Details</label>
+              <textarea id="clientMessage" rows="4" class="form-control" placeholder="Specify size, tension, brand, or any questions..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>SRI VARI <span>SPORTS</span></h3>
+          <p style="margin-bottom: 1.5rem;">Authentic sports accessories, quality footwears, elite training materials, and custom-stringing facilities. Providing standard gear for victory since 2011.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#features">Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#contact">Contact Store</a></li>
+            <li><a href="#contact">Custom Fitting</a></li>
+            <li><a href="#about">Product Warranty</a></li>
+            <li><a href="#contact">Store Locator</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sri Vari Sports. All Rights Reserved.</p>
+        <p style="font-size: 0.85rem;">Designed with Passion for Sports Enthusiasts.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript for Interactive Components -->
+  <script>
+    // Hamburger Menu Toggle
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    
+    hamburger.addEventListener('click', () => {
+      navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+      if (navLinks.style.display === 'flex') {
+        navLinks.style.flexDirection = 'column';
+        navLinks.style.position = 'absolute';
+        navLinks.style.top = '100%';
+        navLinks.style.left = '0';
+        navLinks.style.width = '100%';
+        navLinks.style.background = 'var(--bg-primary)';
+        navLinks.style.padding = '1.5rem 2rem';
+        navLinks.style.borderBottom = '1px solid var(--glass-border)';
+      }
+    });
+
+    // Category Filtering Logic
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('.product-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Toggle Active Class on buttons
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filterValue = btn.getAttribute('data-filter');
+
+        productCards.forEach(card => {
+          if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+            card.style.display = 'flex';
+            card.style.animation = 'fadeInUp 0.4s ease';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Dynamic Product Inquiry Auto-filling
+    const enquiryButtons = document.querySelectorAll('.enquire-btn');
+    const productInput = document.getElementById('clientProduct');
+    const inquirySection = document.getElementById('contact');
+
+    enquiryButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const productName = btn.getAttribute('data-product');
+        if (productInput) {
+          productInput.value = productName;
+          // Smooth scroll to the inquiry section
+          inquirySection.scrollIntoView({ behavior: 'smooth' });
+          // Focus the input
+          setTimeout(() => {
+            productInput.focus();
+          }, 800);
+        }
+      });
+    });
+
+    // Handle Form Submission
+    const form = document.getElementById('inquiryForm');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value;
+      const contact = document.getElementById('clientContact').value;
+      const product = document.getElementById('clientProduct').value;
+      
+      alert(`Thank you, ${name}! Your inquiry about "${product || 'general sports gear'}" has been successfully recorded. We will contact you at ${contact} shortly.`);
+      form.reset();
+    });
+
+    // Update active nav links on scroll
+    const sections = document.querySelectorAll('section');
+    const navItems = document.querySelectorAll('.nav-links a');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= (sectionTop - 150)) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navItems.forEach(item => {
+        item.classList.remove('active');
+        if (item.getAttribute('href') === `#${current}`) {
+          item.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>

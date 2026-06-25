@@ -1,0 +1,7 @@
+# Temporary files
+temp_view.html
+
+# Operating System files
+Thumbs.db
+.DS_Store
+desktop.ini

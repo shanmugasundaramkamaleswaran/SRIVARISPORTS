@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Viewer</title>
+  <style>
+    body { font-family: sans-serif; background: #222; color: #fff; padding: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .card { background: #333; padding: 10px; border-radius: 8px; text-align: center; }
+    img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 10px auto; }
+  </style>
+</head>
+<body>
+  <h1>Image Viewer</h1>
+  <div class="grid">
+    <div class="card"><h3>IMG1.jpg</h3><img src="IMG1.jpg"></div>
+    <div class="card"><h3>IMG2.jpg</h3><img src="IMG2.jpg"></div>
+    <div class="card"><h3>IMG3.webp</h3><img src="IMG3.webp"></div>
+    <div class="card"><h3>IMG5.webp</h3><img src="IMG5.webp"></div>
+    <div class="card"><h3>IMG6</h3><img src="IMG6"></div>
+  </div>
+</body>
+</html>
