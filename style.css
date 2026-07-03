@@ -421,6 +421,150 @@ header {
   letter-spacing: 1px;
 }
 
+/* Brands Section (Logo Marquee) Styling */
+.logo-marquee-section {
+  padding: 4rem 0;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--glass-border);
+  overflow: hidden;
+  position: relative;
+}
+
+.logo-marquee-title {
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--text-muted);
+  margin-bottom: 2.5rem;
+}
+
+.logo-marquee-container {
+  display: flex;
+  overflow: hidden;
+  user-select: none;
+  position: relative;
+  width: 100%;
+}
+
+/* Mask to fade logos on the sides */
+.logo-marquee-container::before,
+.logo-marquee-container::after {
+  content: "";
+  height: 100%;
+  width: 150px;
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.logo-marquee-container::before {
+  left: 0;
+  top: 0;
+  background: linear-gradient(to right, var(--bg-secondary) 0%, transparent 100%);
+}
+
+.logo-marquee-container::after {
+  right: 0;
+  top: 0;
+  background: linear-gradient(to left, var(--bg-secondary) 0%, transparent 100%);
+}
+
+.logo-marquee-track {
+  display: flex;
+  gap: 5rem;
+  width: max-content;
+  animation: marquee-scroll 25s linear infinite;
+  align-items: center;
+}
+
+/* Pause marquee on hover */
+.logo-marquee-container:hover .logo-marquee-track {
+  animation-play-state: paused;
+}
+
+.logo-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  transition: all var(--transition-fast);
+  padding: 0.4rem 1rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid transparent;
+}
+
+.logo-item:hover {
+  background: rgba(255, 255, 255, 0.03);
+  transform: scale(1.05);
+}
+
+/* Unique color themes on hover for each brand in marquee */
+.logo-item[data-brand="yonex"]:hover {
+  color: #00f0ff;
+  border-color: rgba(0, 240, 255, 0.2);
+  box-shadow: 0 5px 15px rgba(0, 240, 255, 0.1);
+}
+.logo-item[data-brand="lining"]:hover {
+  color: #ff007f;
+  border-color: rgba(255, 0, 127, 0.2);
+  box-shadow: 0 5px 15px rgba(255, 0, 127, 0.1);
+}
+.logo-item[data-brand="nivia"]:hover {
+  color: #39ff14;
+  border-color: rgba(57, 255, 20, 0.2);
+  box-shadow: 0 5px 15px rgba(57, 255, 20, 0.1);
+}
+.logo-item[data-brand="cosco"]:hover {
+  color: #ffaa00;
+  border-color: rgba(255, 170, 0, 0.2);
+  box-shadow: 0 5px 15px rgba(255, 170, 0, 0.1);
+}
+.logo-item[data-brand="sunfly"]:hover {
+  color: #00ffaa;
+  border-color: rgba(0, 255, 170, 0.2);
+  box-shadow: 0 5px 15px rgba(0, 255, 170, 0.1);
+}
+.logo-item[data-brand="maspro"]:hover {
+  color: #a000ff;
+  border-color: rgba(160, 0, 255, 0.2);
+  box-shadow: 0 5px 15px rgba(160, 0, 255, 0.1);
+}
+.logo-item[data-brand="kamachi"]:hover {
+  color: #0088ff;
+  border-color: rgba(0, 136, 255, 0.2);
+  box-shadow: 0 5px 15px rgba(0, 136, 255, 0.1);
+}
+.logo-item[data-brand="vicky"]:hover {
+  color: #ffff00;
+  border-color: rgba(255, 255, 0, 0.2);
+  box-shadow: 0 5px 15px rgba(255, 255, 0, 0.1);
+}
+
+.logo-svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  transition: all var(--transition-fast);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
 /* Products Section */
 .products-filter {
   display: flex;
